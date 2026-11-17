@@ -1,0 +1,1 @@
+import{G as e,lt as t,st as n}from"./CmhQzMWD.js";function r(){let r=t(null);return{get current(){return e(r)},request(e){n(r,e,!0)},confirm(){let t=e(r);n(r,null),t?.run()},cancel(){n(r,null)}}}export{r as t};

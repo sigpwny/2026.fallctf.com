@@ -1,0 +1,1 @@
+import{F as e,L as t,_t as n,a as r,gt as i,m as a,o,p as s}from"./CmhQzMWD.js";import"./xihTtKlq.js";var c=new Set([`$$slots`,`$$events`,`$$legacy`,`value`]),l=t(`<input/>`);function u(t,u){n(u,!0);let d=r(u,`value`,15),f=o(u,c);var p=l();a(p,()=>({...f}),void 0,void 0,void 0,`svelte-9sh1h6`,!0),s(p,d),e(t,p),i()}export{u as t};

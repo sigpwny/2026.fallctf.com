@@ -1,0 +1,1 @@
+function e(e){let t=[`th`,`st`,`nd`,`rd`],n=e%100;return`${e}${t[(n-20)%10]??t[n]??t[0]}`}export{e as t};

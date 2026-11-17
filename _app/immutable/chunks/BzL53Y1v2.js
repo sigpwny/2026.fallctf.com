@@ -1,0 +1,1 @@
+function e(e){let t=null;return n=>(t=n,e(n),()=>{t===n&&(t=null,e(null))})}export{e as t};

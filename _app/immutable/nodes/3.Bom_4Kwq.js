@@ -1,0 +1,1 @@
+import{Ct as e,F as t,L as n,T as r,b as i,nt as a}from"../chunks/CmhQzMWD.js";import"../chunks/xihTtKlq.js";var o=n(`<auth-layout><auth-container><!></auth-container></auth-layout>`,2);function s(n,s){var c=o();i(c,1,`svelte-5bky5h`);var l=a(c);i(l,1,`svelte-5bky5h`);var u=a(l);r(u,()=>s.children),e(l),e(c),t(n,c)}export{s as component};

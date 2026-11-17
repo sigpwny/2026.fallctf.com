@@ -1,0 +1,1 @@
+import{Ct as e,F as t,L as n,T as r,b as i,nt as a}from"./CmhQzMWD.js";import"./xihTtKlq.js";var o=n(`<ui-chip><!></ui-chip>`,2);function s(n,s){var c=o();i(c,1,`svelte-5gjcs`);var l=a(c);r(l,()=>s.children),e(c),t(n,c)}export{s as t};

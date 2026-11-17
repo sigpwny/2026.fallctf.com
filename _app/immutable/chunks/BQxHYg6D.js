@@ -1,0 +1,1 @@
+import{f as e}from"./MsRDeywi.js";async function t(t,n,r=`Failed to copy to clipboard`){try{await navigator.clipboard.writeText(t),e.success(n)}catch{e.error(r)}}export{t};

@@ -1,0 +1,1 @@
+import{xr as e}from"./MsRDeywi.js";var t=e.challsRead|e.usersWrite|e.settingsWrite;function n(e,t){return e!=null&&((e.perms??0)&t)===t}function r(e,t){return e!=null&&((e.perms??0)&t)!==0}export{r as n,n as r,t};

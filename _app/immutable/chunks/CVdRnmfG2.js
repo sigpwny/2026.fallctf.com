@@ -1,0 +1,1 @@
+function e(e){return`${e.toUpperCase().split(``).map(e=>(e.charCodeAt(0)+127397).toString(16)).join(`-`)}.svg`}export{e as t};

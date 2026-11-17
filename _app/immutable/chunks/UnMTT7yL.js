@@ -1,0 +1,1 @@
+import{$ as e,s as t,t as n,wn as r}from"./MsRDeywi.js";import{a as i,i as a,o,s}from"./Djwzq_MJ.js";var c=o({queryKey:i.clientConfig,queryFn:async()=>{let i=await n(e),o=a(i,r);return t(o),o},staleTime:1/0,gcTime:1/0});function l(){return s(()=>c)}export{l as n,c as t};

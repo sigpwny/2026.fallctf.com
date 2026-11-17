@@ -1,0 +1,1 @@
+import{_t as e,c as t,gt as n,r}from"../chunks/CmhQzMWD.js";import"../chunks/xihTtKlq.js";import"../chunks/BbUl13Hl.js";function i(i,a){e(a,!1),r(()=>{let e=new URLSearchParams(location.search);window.opener?.postMessage({kind:`ctftimeCallback`,state:e.get(`state`),ctftimeCode:e.get(`code`)},location.origin),window.close()}),t(),n()}export{i as component};

@@ -1,0 +1,1 @@
+function e(e,t){let n=10**Math.floor(Math.log10(e)),r=e/n,i;return i=t?r<1.5?1:r<3?2:r<7?5:10:r<=1?1:r<=2?2:r<=5?5:10,i*n}function t(t,n=4){if(!(t>0)||!Number.isFinite(t))return{max:1,values:[0,1]};let r=Math.max(1,e(t/Math.max(1,n),!0)),i=Math.ceil(t/r)*r,a=[];for(let e=0;e<=i;e+=r)a.push(e);return{max:i,values:a}}export{t};
